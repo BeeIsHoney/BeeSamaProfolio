@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Student Management API — Spring Boot CRUD</title>
+  <desc id="desc">Illustration of a REST API connecting a request to a controller, service, repository and MySQL database.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#101b23"/><stop offset="1" stop-color="#0a1018"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#263b40" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="accent"><stop stop-color="#8bd350"/><stop offset="1" stop-color="#46d8ad"/></linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <path d="M0 0H1200" stroke="url(#accent)" stroke-width="8"/>
+  <rect x="64" y="58" width="250" height="38" rx="19" fill="#213b34" stroke="#4b936a"/>
+  <text x="189" y="83" text-anchor="middle" fill="#a5e7ad" font-size="17" font-weight="600" font-family="Arial,sans-serif" letter-spacing="2">BACKEND / JAVA 21</text>
+  <text x="64" y="164" fill="#f4f8fa" font-family="Arial,sans-serif" font-size="52" font-weight="750">Student Management</text>
+  <text x="64" y="218" fill="#90dda1" font-family="Arial,sans-serif" font-size="50" font-weight="750">REST API</text>
+  <text x="64" y="263" fill="#94aeb5" font-family="Arial,sans-serif" font-size="23">Spring Boot  ·  JPA  ·  MySQL</text>
+  <rect x="64" y="307" width="614" height="365" rx="18" fill="#14222d" stroke="#41605e" stroke-width="2"/>
+  <rect x="64" y="307" width="614" height="52" rx="18" fill="#1d323a"/>
+  <circle cx="92" cy="333" r="6" fill="#e5847c"/><circle cx="113" cy="333" r="6" fill="#e7c56e"/><circle cx="134" cy="333" r="6" fill="#8bd350"/>
+  <text x="164" y="339" fill="#d8e7e9" font-size="18" font-family="Arial,sans-serif">API routes</text>
+  <g font-family="Arial,sans-serif" font-size="20">
+    <g transform="translate(88 380)"><rect width="88" height="34" rx="6" fill="#1d513d"/><text x="44" y="23" text-anchor="middle" fill="#a0edbf" font-weight="700">POST</text><text x="110" y="23" fill="#dcecef">/api/students/create</text></g>
+    <g transform="translate(88 433)"><rect width="88" height="34" rx="6" fill="#194961"/><text x="44" y="23" text-anchor="middle" fill="#9ce0f9" font-weight="700">GET</text><text x="110" y="23" fill="#dcecef">/api/students/page</text></g>
+    <g transform="translate(88 486)"><rect width="88" height="34" rx="6" fill="#614b20"/><text x="44" y="23" text-anchor="middle" fill="#ffe0a0" font-weight="700">PATCH</text><text x="110" y="23" fill="#dcecef">/api/students/edit/{id}</text></g>
+    <g transform="translate(88 539)"><rect width="88" height="34" rx="6" fill="#5b303d"/><text x="44" y="23" text-anchor="middle" fill="#ffb8c2" font-weight="700">DELETE</text><text x="110" y="23" fill="#dcecef">/api/students/delete/{id}</text></g>
+    <path d="M88 597H654" stroke="#36505a"/>
+    <text x="88" y="630" fill="#8cdaa3" font-size="18">DTOs  •  Validation  •  JPQL  •  Pagination</text>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="746" y="307" width="390" height="365" rx="18" fill="#14222d" stroke="#41605e" stroke-width="2"/>
+    <text x="941" y="347" fill="#a7bdc3" font-size="17" letter-spacing="2">LAYERED ARCHITECTURE</text>
+    <g stroke="#527c70" stroke-width="2"><path d="M941 418v18 M941 488v18 M941 558v18"/></g>
+    <g font-size="21" font-weight="600">
+      <rect x="781" y="366" width="320" height="52" rx="9" fill="#203a40" stroke="#4b776f"/><text x="941" y="399" fill="#c5f0da">REST Controller</text>
+      <rect x="781" y="436" width="320" height="52" rx="9" fill="#203a40" stroke="#4b776f"/><text x="941" y="469" fill="#c5f0da">Service / DTO Mapper</text>
+      <rect x="781" y="506" width="320" height="52" rx="9" fill="#203a40" stroke="#4b776f"/><text x="941" y="539" fill="#c5f0da">JPA Repository</text>
+      <rect x="781" y="576" width="320" height="52" rx="9" fill="#254831" stroke="#82cc70"/><text x="941" y="609" fill="#c8f2b1">MySQL Database</text>
+    </g>
+  </g>
+</svg>

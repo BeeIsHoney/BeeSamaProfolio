@@ -7,6 +7,8 @@ A personal portfolio built with **React 19** and **Vite**, showcasing Java/Sprin
 - **JiaFu Game Store** — a Java/Spring Boot and React digital top-up platform with wallet and order workflows. [Live site](https://jiafu-game.store).
 - **The Silent Legacy** — a React-powered, interactive 2.5D space exploration experience made for the 2026 NASA Space Apps Challenge. [Live demo](https://silent-legacy-orbit-live.vercel.app/) · [Source](https://github.com/sithuaunglife/the-silent-legacy).
 
+- **Student Management API** — a basic backend CRUD project built with Java, Spring Boot, Spring Data JPA, and MySQL, including DTOs, validation, filtering, pagination, and sorting. [Source](https://github.com/BeeIsHoney/simple_crud).
+
 Project descriptions, categories, links, and case-study content are maintained in `src/data/portfolio.js`. Certificates are in `src/data/certificates.js`.
 
 ![The Silent Legacy — interactive 2.5D Moon and Mars exploration](https://res.cloudinary.com/bvoft2ib/image/upload/f_auto,q_auto,w_1000/v1794922236/bee-portfolio/the-silent-legacy-demo.png)

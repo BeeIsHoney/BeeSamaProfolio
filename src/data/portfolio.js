@@ -102,4 +102,36 @@ export const projects = [
       ],
     },
   },
+  {
+    title: 'Student Management API',
+    slug: 'student-management-api',
+    category: 'Basic Backend REST API',
+    description:
+      'An independently built Spring Boot CRUD API for managing student records, with JPA, validation, custom queries, search, filtering, and pagination.',
+    tags: ['Java 21', 'Spring Boot', 'Spring Data JPA', 'MySQL', 'REST API'],
+    image: '/projects/student-management-api/cover.svg',
+    sourceUrl: 'https://github.com/BeeIsHoney/simple_crud',
+    details: {
+      overview:
+        'A backend-focused learning project built to strengthen Java and Spring Boot fundamentals through a complete student management REST API. The application separates controllers, service logic, repositories, entities, and DTO mapping while persisting records in MySQL.',
+      technologies: ['Java 21', 'Spring Boot', 'Spring Data JPA', 'Hibernate', 'MySQL', 'Maven', 'Postman'],
+      features: [
+        'Create, retrieve, partially update, and delete student records.',
+        'Request and response DTOs using Java records and reusable entity mapping.',
+        'Bean Validation with structured error responses and global exception handling.',
+        'Custom JPQL queries for duplicate checks, case-insensitive search, and optional filters.',
+        'Pagination and sorting through Spring Data JPA.',
+        'REST API requests tested manually with Postman, with a focused sorting regression test included.',
+      ],
+    },
+    caseStudy: {
+      challenge: 'Build a small API independently while applying clean backend architecture and improving database access beyond basic CRUD.',
+      approach: 'Started with controller, service, and repository layers, then added DTO mapping, request validation, custom exceptions, targeted JPQL queries, and pageable results.',
+      highlights: [
+        'Database uniqueness and a targeted query help prevent duplicate student IDs.',
+        'Partial updates preserve unchanged fields.',
+        'Pagination and sorting support manageable, ordered API responses.',
+      ],
+    },
+  },
 ];
