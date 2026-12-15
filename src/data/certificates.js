@@ -14,6 +14,13 @@ export const certificates = [
     date: 'November 14–15, 2026',
   },
   {
+    title: 'Japanese N5 Beginner Course — Certificate of Achievement (180 Hours)',
+    image: '/certificates/edvantage-n5-certificate.webp',
+    portrait: true,
+    issuer: 'Edvantage Language Academy',
+    date: 'Undated',
+  },
+  {
     title: 'One Stop Java Course — Batch 12',
     image: '/certificates/certificate1.jpg',
     issuer: 'Java Developer Class (JDC)',
