@@ -3475,6 +3475,11 @@ main > section,
   display: block;
 }
 
+.certificate-card img.certificate-image-portrait {
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.18);
+}
+
 .certificate-card-copy {
   padding: 16px;
 }

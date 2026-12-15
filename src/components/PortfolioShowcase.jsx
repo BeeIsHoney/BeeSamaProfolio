@@ -267,6 +267,7 @@ export default function PortfolioShowcase() {
                     >
                       <img
                         src={certificate.image}
+                        className={certificate.portrait ? 'certificate-image-portrait' : undefined}
                         alt={certificate.title}
                         loading="lazy"
                       />
