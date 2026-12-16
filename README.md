@@ -9,6 +9,8 @@ A personal portfolio built with **React 19** and **Vite**, showcasing Java/Sprin
 
 - **Student Management API** — a basic backend CRUD project built with Java, Spring Boot, Spring Data JPA, and MySQL, including DTOs, validation, filtering, pagination, and sorting. [Source](https://github.com/BeeIsHoney/simple_crud).
 
+- **Task Management API** — an authenticated Java/Spring Boot REST API for projects and tasks with relational JPA mappings, BCrypt login, JWT, role-based authorization, resource ownership, and transaction logic. [Source](https://github.com/BeeIsHoney/TaskManagementApi).
+
 Project descriptions, categories, links, and case-study content are maintained in `src/data/portfolio.js`. Certificates are in `src/data/certificates.js`.
 
 ![The Silent Legacy — interactive 2.5D Moon and Mars exploration](https://res.cloudinary.com/bvoft2ib/image/upload/f_auto,q_auto,w_1000/v1794922236/bee-portfolio/the-silent-legacy-demo.png)

@@ -134,4 +134,55 @@ export const projects = [
       ],
     },
   },
+  {
+    "title": "Task Management API",
+    "slug": "task-management-api",
+    "category": "Authenticated Backend REST API",
+    "description": "A relational Spring Boot REST API for projects and tasks, with stateless JWT authentication, role-based access control, resource ownership, and transactional service logic.",
+    "tags": [
+      "Java 21",
+      "Spring Boot",
+      "Spring Security",
+      "JWT",
+      "Spring Data JPA",
+      "MySQL"
+    ],
+    "image": "/projects/task-management-api/cover.svg",
+    "sourceUrl": "https://github.com/BeeIsHoney/TaskManagementApi",
+    "details": {
+      "overview": "A backend-focused learning project that builds on relational data modeling and REST API design. The API manages users, projects, and tasks using MySQL, with database-backed authentication, signed JWT bearer tokens, and authorization checks based on roles and resource ownership.",
+      "technologies": [
+        "Java 21",
+        "Spring Boot",
+        "Spring MVC",
+        "Spring Security",
+        "JWT",
+        "Spring Data JPA",
+        "Hibernate",
+        "MySQL",
+        "Maven",
+        "JUnit",
+        "Mockito",
+        "Postman"
+      ],
+      "features": [
+        "User registration and login with BCrypt password hashing and signed, short-lived JWT access tokens.",
+        "Project and task CRUD with one-to-many relationships, status, priority, and due dates.",
+        "Role-based access and owner-scoped resource queries: users access their own projects while administrators can access all.",
+        "Stateless bearer-token validation, including signature, issuer, audience, and expiration.",
+        "Request and response DTOs, mappers, validation, and global error handling.",
+        "Transactional service operations and prevention of project deletion while tasks remain.",
+        "Nine focused JUnit/Mockito ownership-authorization test methods in the repository."
+      ]
+    },
+    "caseStudy": {
+      "challenge": "Extend a basic CRUD backend into a relational application that requires authenticated identities, ownership isolation, and consistent project/task operations.",
+      "approach": "Implemented user, project, and task entities, separated controller and service responsibilities, moved authorization into owner-scoped service queries, and integrated Spring Security's JWT resource server support.",
+      "highlights": [
+        "A project owner is derived from the authenticated identity rather than a client-supplied owner ID.",
+        "Task access follows the parent project's ownership, with administrative access handled explicitly.",
+        "Signed access tokens and stateless security protect the REST endpoints; ownership tests cover key cross-user access scenarios."
+      ]
+    }
+  },
 ];
